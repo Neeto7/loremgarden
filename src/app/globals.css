@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+:root {
+  --background: #F9F2DF;
+}
+
+body {
+  background-color: var(--background);
+  color: #1a1a1a; /* biar teks tetap jelas */
+  font-family: sans-serif;
+}
+
+@keyframes scrollUp {
+  0% { transform: translateY(0); }
+  100% { transform: translateY(-50%); }
+}
+
+@keyframes scrollDown {
+  0% { transform: translateY(-50%); }
+  100% { transform: translateY(0); }
+}
+
+.animate-scrollUp {
+  animation: scrollUp 25s linear infinite;
+}
+
+.animate-scrollDown {
+  animation: scrollDown 25s linear infinite;
+}
